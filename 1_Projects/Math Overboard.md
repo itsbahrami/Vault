@@ -107,3 +107,27 @@ $$
 			&= 201
 \end{aligned}
 $$
+
+### 1.5. Decimal Point Numbers
+
+(Nothing special here.)
+
+### 1.6. The Scientific Notation
+
+- The distance to the nearest galaxy, Andromeda, at $1,200,000,000,000,000,000$ miles distance.
+
+$$
+1.2E18 = 1,200,000,000,000,000,000
+$$
+
+### 1.7. The rules of arithmetic
+
+(Nothing...)
+
+### 1.8. The number line
+
+(Nothing...)
+
+### 1.9. How to study maths
+
+(Nothing...)
