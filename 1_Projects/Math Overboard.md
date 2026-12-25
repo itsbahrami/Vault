@@ -108,26 +108,39 @@ $$
 \end{aligned}
 $$
 
-### 1.5. Decimal Point Numbers
-
-(Nothing special here.)
-
-### 1.6. The Scientific Notation
-
-- The distance to the nearest galaxy, Andromeda, at $1,200,000,000,000,000,000$ miles distance.
-
 $$
 1.2E18 = 1,200,000,000,000,000,000
 $$
 
-### 1.7. The rules of arithmetic
+$$
+m - n = p\\
+=\\
+m = n + p 
+$$
 
-(Nothing...)
+$$
+a - b = -(b - a)
+$$
 
-### 1.8. The number line
+$$
+|x| \to \text{absolute value or magnitude}
+$$
 
-(Nothing...)
+$$
+-(-b) = +b
+$$
 
-### 1.9. How to study maths
+$$
+x - (y - z) = x - y + z \\
+\text{in ()s get reversed}
+$$
 
-(Nothing...)
+$$
+m \div n = q\\
+=\\
+m = n \times q 
+$$
+
+$$
+
+$$
